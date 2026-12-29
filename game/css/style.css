@@ -1,0 +1,70 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: radial-gradient(1200px 700px at 50% -10%, #1d3a5f 0%, #0b1626 55%, #060d18 100%);
+  color: #eaf3ff; font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh; overflow-x: hidden;
+}
+#app { max-width: 1280px; margin: 0 auto; padding: 8px 10px 4px; }
+#topbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 6px 14px; background: linear-gradient(180deg, #16304f, #0f2338);
+  border: 1px solid #2b4d75; border-radius: 12px;
+}
+.brand { font-weight: 800; letter-spacing: 1.5px; font-size: 20px; }
+.brand small { color: #8fc3ff; font-weight: 600; letter-spacing: .5px; font-size: 13px; margin-left: 6px; }
+.brand-stone {
+  display: inline-block; width: 18px; height: 18px; border-radius: 50%; vertical-align: -3px;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #b9c9d8 55%, #5d7186);
+  box-shadow: inset 0 0 0 3px #d43a2f;
+}
+#matchline { font-size: 17px; font-weight: 700; color: #ffe9a8; }
+#coins { font-weight: 800; color: #ffd75e; font-size: 16px; }
+#stage { display: flex; gap: 10px; margin-top: 10px; align-items: stretch; justify-content: center; }
+.panel {
+  width: 300px; flex: 0 0 300px; background: linear-gradient(180deg, #12283f, #0c1c2e);
+  border: 1px solid #274a6e; border-radius: 14px; padding: 12px 14px; overflow: hidden;
+}
+.panel h2 { font-size: 14px; letter-spacing: 2px; color: #8fc3ff; margin: 8px 0 6px; }
+.panel h2:first-child { margin-top: 0; }
+#sheetwrap {
+  flex: 0 0 auto; border-radius: 14px; overflow: hidden;
+  border: 1px solid #3a618c; box-shadow: 0 14px 44px rgba(0,0,0,.55);
+}
+#sheet { display: block; width: 520px; height: 680px; max-width: 92vw; }
+table.score { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.score th, table.score td { padding: 4px 6px; text-align: center; border-bottom: 1px solid #22425f; }
+table.score th { color: #8fc3ff; font-size: 12px; letter-spacing: 1px; }
+table.score td.team { text-align: left; font-weight: 700; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.dot.red { background: #e04434; } .dot.yellow { background: #f4c542; }
+.hammer { color: #ffd75e; font-size: 13px; }
+.stones-left { font-size: 15px; line-height: 1.5; }
+.big-call {
+  background: #0a1a2c; border: 1px solid #2b4d75; border-radius: 10px;
+  padding: 9px 11px; font-size: 15px; line-height: 1.45; min-height: 66px;
+}
+.big-call b { color: #ffe9a8; }
+.club-row { display: flex; justify-content: space-between; padding: 4px 2px; font-size: 14px; border-bottom: 1px dashed #22425f; }
+.club-row.now { color: #ffe9a8; font-weight: 700; }
+.club-row.done { color: #7fd08a; }
+button {
+  background: linear-gradient(180deg, #2b5b8f, #1c4066); color: #fff; border: 1px solid #4a7cae;
+  border-radius: 9px; padding: 8px 10px; font-size: 14px; font-weight: 700; cursor: pointer; width: 100%;
+}
+button:hover { filter: brightness(1.15); }
+button:disabled { opacity: .45; cursor: default; }
+button.primary { background: linear-gradient(180deg, #d84a35, #a82c1c); border-color: #f0806c; font-size: 17px; padding: 11px; }
+.btn-row { display: flex; gap: 6px; margin: 6px 0; }
+.btn-row button.sel { outline: 2px solid #ffd75e; }
+.meter { height: 16px; background: #0a1a2c; border: 1px solid #2b4d75; border-radius: 8px; overflow: hidden; position: relative; }
+.meter > div { height: 100%; background: linear-gradient(90deg, #3fa7d6, #ffd75e 70%, #e04434); }
+.meter-label { display: flex; justify-content: space-between; font-size: 12px; color: #a9c8e8; margin: 3px 0 8px; }
+.upgrade { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px dashed #22425f; font-size: 14px; }
+.upgrade button { width: auto; padding: 5px 10px; }
+.pips { color: #ffd75e; letter-spacing: 2px; }
+#hintbar { text-align: center; color: #7fa5c9; font-size: 13px; padding: 7px 0 4px; }
+@media (max-width: 1120px) { .panel { width: 230px; flex-basis: 230px; } }
+@media (max-width: 860px) {
+  #stage { flex-wrap: wrap; } .panel { width: 46vw; flex-basis: 46vw; }
+  #sheet { width: 92vw; height: auto; }
+}
